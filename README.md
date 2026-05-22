@@ -14,6 +14,7 @@ small websites or web app flows.
   findings.
 - `checklists/manual-web-qa-checklist.md`: the checklist used for this kind of
   review.
+- `ORIGINALITY.md`: public-readiness and originality notes for this sample.
 
 ## What The Sample Demonstrates
 
